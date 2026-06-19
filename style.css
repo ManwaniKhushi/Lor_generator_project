@@ -1,0 +1,267 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e8eef7, #f9fbff);
+  min-height: 100vh;
+   color: #2c3e50;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Wrapper */
+.app {
+  width: 100%;
+  max-width: 700px;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Main */
+.main {
+  text-align: center;
+ justify-content: center;
+  margin-bottom: 40px;
+}
+
+/* Topbar */
+ h1 {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 45px;
+}
+
+ p {
+  margin-top: 5px;
+  color: #666;
+  font-size: 20px;
+}
+.card {
+  justify-self: center;
+  width: 600px;
+  background: white;
+  padding: 30px 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.card h2  {
+  color: #34495e;
+  font-size: 35px;
+  margin-bottom: 15px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.card button {
+  margin-bottom: 10px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 0;
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: background 0.2s ease;
+
+}
+.card button:hover {
+  background: #122757;
+  box-shadow: gray;
+}
+input{
+  display: block;
+   width: 300px;
+   margin: 10px;
+   padding: 10px;
+   height: 50px;
+   border-radius: 8px;
+   margin-bottom: 20px;
+   border: 1px solid #666;
+   justify-self: center;
+}
+/* Dark Mode */
+body.dark {
+  background: linear-gradient(135deg, #0f172a, #020617);
+}
+
+body.dark .card,
+body.dark .main {
+  background: transparent;
+  color: white;
+}
+
+body.dark .card {
+  background: #1e293b;
+}
+
+body.dark .card h3 {
+  color: #e5e7eb;
+}
+
+input:placeholder-shown{
+font-size: 20px;
+
+} 
+
+.sign-in-header {
+
+  font-size: 25px;
+ color :  #2c3e50;
+}
+
+
+.content form {
+  max-width: 1000px;
+  margin: 30px auto 0;
+}
+
+.content label {
+  display: block;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.content input[type="text"],
+.content input[type="email"],
+.content input[type="tel"]
+ {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 20px;
+  box-sizing: border-box;
+   margin-left: 20px;
+
+}
+
+.content input[type="text"]:focus,
+.content input[type="email"]:focus,
+.content input[type="tel"]:focus
+{
+  border-color: #3b82f6;
+  outline: none;
+}
+ .content select{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  margin-left: 10px;
+ }
+
+ .signup button , .content button[type="submit"] {
+  background: #3b82f6;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.content button[type="submit"]:hover ,.signup button:hover {
+  background: #2563eb;
+}
+
+.form-row{
+  display:flex;
+  gap:20px;
+}
+
+.form-group{
+margin-left: 20px;
+  flex:1;
+}
+.signup {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+.signup button{
+  width: 200px;
+
+}
+.message {
+text-align: center;
+ background-color: #d4edda;
+  color: #155724;
+  padding: 12px 15px;
+  border-left: 5px solid #28a745;
+  border-radius: 6px;
+  font-weight: 500; 
+  height: 100px;
+  align-content: center;
+  width: 97%;
+  justify-self: center;
+}
+.form2 {
+  margin-top: 25px;
+  display:flex;
+  width:600px;
+  align-items:center;
+  justify-self:center;
+  justify-content: center;
+}
+
+.form2 input[type='text']{
+  border-width: 2px;
+  width: 200px;
+}
+
+.form-design{
+  justify-self: center;
+  width: 980px;
+  background: white;
+padding-top: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.contact-btn{
+    background-color:#007bff;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.contact-btn:hover{
+    background-color:#0056b3;
+}
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+body.dark .sidebar {
+  background: #1e1e1e;
+}
+
+body.dark .topbar {
+  background: #1f1f1f;
+}
