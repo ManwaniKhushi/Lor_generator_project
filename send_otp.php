@@ -42,7 +42,7 @@ $mail->Password = "MAIL_PASS";
 $mail->SMTPSecure = "tls";
 $mail->Port = 587;
 
-$mail->setFrom("manvanikhushi9@gmail.com", "LOR Portal");
+$mail->setFrom("MAIL_USER", "LOR Portal");
 $mail->addAddress($email);
 
 $mail->Subject = "OTP Verification";
